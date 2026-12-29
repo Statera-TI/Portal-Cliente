@@ -21,7 +21,7 @@ para a atualização.
 Para uma versão específica ou abrir o portal ao final:
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Statera-TI/Portal-Cliente/main/instalar-portal.ps1))) -Versao 2.1.3 -AbrirDepois
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Statera-TI/Portal-Cliente/main/instalar-portal.ps1))) -Versao 2.1.6 -AbrirDepois
 ```
 
 ## Baixar só o instalador
